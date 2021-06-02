@@ -16,5 +16,5 @@
 * ## shikhar's wiki
   
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home)
-  * [Project Description]()
-  * [Project Board]()
+  * [Project Description](https://github.com/shikharvashistha/codes/wiki/Project-Description)
+  * [Project Board](https://github.com/shikharvashistha/codes/projects/1)
